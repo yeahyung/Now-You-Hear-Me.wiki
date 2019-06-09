@@ -1,4 +1,4 @@
-# Welcome to the Now-You-See-Me wiki!
+# Welcome to the Now-You-Hear-Me wiki!
 
 ***
 
