@@ -4,6 +4,6 @@
 
 ## [Project Introduction](https://github.com/yeahyung/Now-You-See-Me/wiki/Project-Introduction)
 
-## System Architecture
+## [System Architecture](https://github.com/yeahyung/Now-You-See-Me/wiki/System-Architecture)
 
-## Installation & Code Explanation (API)
+## [Installation & Code-Explanation (API)](https://github.com/yeahyung/Now-You-See-Me/wiki/Installation-&-Code-Explanation-(API))
