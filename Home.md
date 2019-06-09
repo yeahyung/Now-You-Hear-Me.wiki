@@ -1,8 +1,9 @@
-Welcome to the Now-You-See-Me wiki!
+# Welcome to the Now-You-See-Me wiki!
 
+***
 
-Project Introduction
+## Project Introduction
 
-System Architecture
+## System Architecture
 
-Installation & Code Explanation (API)
+## Installation & Code Explanation (API)
