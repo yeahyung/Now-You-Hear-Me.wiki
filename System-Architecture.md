@@ -1,4 +1,5 @@
-
+![](https://github.com/yeahyung/Now-You-See-Me/blob/master/image/c.PNG)
+![](https://github.com/yeahyung/Now-You-See-Me/blob/master/image/d.PNG)
 
 ## 1) Sensor (사운드, 진동)
    사운드 센서로 3방향의 소리 크기를 구한 뒤 일정 크기 이상의 소리가 들릴 경우 사용자에게 진동을 통해 방향을 알려준다.
