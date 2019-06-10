@@ -1,3 +1,27 @@
+##Now You Hear Me
+
+* * *
+image 들어갈꺼
+* * *
+
+###Introduction
+####==# **Neckband assistence system to replace hearing**==
+
+
+- - -
+###Motivation
+It is 5% of the world's deaf population in 2017, according to the World Health Organization. Despite the presence of a large number of deaf people, the penetration rate of medical devices for them is significantly lower.
+
+Deaf people are exposed to dangerous situations, such as not being able to hear fire alarms or hear car horns. Also, because they can't hear own pronunciation, their pronunciation tends to become inarticulate over time.
+
+To solve the discomfort of deaf people, we decided to make a neckband for them.
+
+
+
+
+
+
+
 ## 청각을 대신할 수 있는 넥밴드 보조 시스템 개발
 청각 장애인은 자신의 시각을 벗어난 방향에서 나는 소리에 반응할 수 없기 때문에 위험에 노출되기 쉽다. 그런데 시중에 이미 나와있는 청각 장애인용 장치나 웨어러블 디바이스들은 주변에서 들리는 소리에 대한 정보를 구체적으로 전달하지 못한다. 소리의 방향 정보를 전달해주는 제품이 있긴 하지만 아래의 그림과 같이 제한적으로 밖에 전달하지 못한다는 문제점이 있다. 
 
