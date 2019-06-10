@@ -22,6 +22,16 @@ To solve the discomfort of deaf people, we decided to make a neckband for them.
 
 The goal is to ensure that specific directional information of potentially dangerous sounds is transmitted to the deaf and that systems for seemless communication is implemented with the neckband and smart applications, thereby preventing dangerous accidents and enabling smooth communication with others because of deafness.
 
+---
+### Specialized
+* Problem 1
+> Currently available hearing-impaired devices do not have specific directions for sounds heard around them.(Only in front, back, right, left)
+
+* Our Solution
+> Additional microphone and vibration motor that can recognize sound are added to provide notification by varying the intensity of vibration from four directions(i.e front, back, right, left) as well as diagonals.
+
+![](https://github.com/yeahyung/Now-You-See-Me/blob/master/image/a.png)
+
 
 ## 청각을 대신할 수 있는 넥밴드 보조 시스템 개발
 청각 장애인은 자신의 시각을 벗어난 방향에서 나는 소리에 반응할 수 없기 때문에 위험에 노출되기 쉽다. 그런데 시중에 이미 나와있는 청각 장애인용 장치나 웨어러블 디바이스들은 주변에서 들리는 소리에 대한 정보를 구체적으로 전달하지 못한다. 소리의 방향 정보를 전달해주는 제품이 있긴 하지만 아래의 그림과 같이 제한적으로 밖에 전달하지 못한다는 문제점이 있다. 
