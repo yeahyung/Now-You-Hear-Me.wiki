@@ -75,10 +75,42 @@
 
 * **Sensitivity to ambient noise** can be set. The default setting is set to `334`, living noise decibels. Lowering reduces sensitivity to noise, higher sensitivity increases.
 
-      total -= readings[index];     
+      ``total -= readings[index];     
       readings[index] = abs(analogRead(A0)-334);       
       total += readings[index];     
       index++;       
       if (index >= NUMREADINGS)     
           index = 0;         
       average = abs(total / NUMREADINGS);
+
+## Arduino
+
+* **Normalization** 
+
+       int sound = abs(analogRead(A0)-334);
+       int sound2= abs(analogRead(A1)-334);
+       int sound3= abs(analogRead(A2)-334);
+ 
+       total -= readings[index];     
+       readings[index] = abs(analogRead(A0)-334);     
+       total += readings[index];     
+       index++;       
+       if (index >= NUMREADINGS)     
+         index = 0;         
+       average = abs(total / NUMREADINGS);
+
+       total2 -= readings2[index2];     
+       readings2[index2] = abs(analogRead(A1)-334);     
+       total2 += readings2[index2];     
+       index2++;       
+       if (index2 >= NUMREADINGS)     
+         index2 = 0;         
+       average2 = abs(total2 / NUMREADINGS);
+
+       total3 -= readings3[index3];     
+       readings3[index3] = abs(analogRead(A2)-334);     
+       total3 += readings3[index3];     
+       index3++;       
+       if (index3 >= NUMREADINGS)     
+         index3 = 0;         
+       average3 = abs(total3 / NUMREADINGS);
