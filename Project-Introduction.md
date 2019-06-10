@@ -1,6 +1,6 @@
 ## Now You Hear Me
 
-
+![](https://github.com/yeahyung/Now-You-See-Me/blob/master/image/motivation.png)
 * * *
 
 ### Introduction
