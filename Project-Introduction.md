@@ -1,25 +1,26 @@
-##Now You Hear Me
+## Now You Hear Me
+
 
 * * *
-image 들어갈꺼
-* * *
 
-###Introduction
-####==# **Neckband assistence system to replace hearing**==
+### Introduction
+**Neckband assistence system to replace hearing**
 
 
 - - -
-###Motivation
-It is 5% of the world's deaf population in 2017, according to the World Health Organization. Despite the presence of a large number of deaf people, the penetration rate of medical devices for them is significantly lower.
+### Motivation
+It is 5% of the world's deaf population in 2017, according to the WHO. Despite the presence of a large number of deaf people, the penetration rate of medical devices for them is significantly lower.
 
 Deaf people are exposed to dangerous situations, such as not being able to hear fire alarms or hear car horns. Also, because they can't hear own pronunciation, their pronunciation tends to become inarticulate over time.
 
 To solve the discomfort of deaf people, we decided to make a neckband for them.
 
+---
+### Our objective
+1. Improving the existing deaf neckband issue and communicating direction of sound more accurately.
+2. Creating a function for the deaf to manage their own pronunciation.
 
-
-
-
+The goal is to ensure that specific directional information of potentially dangerous sounds is transmitted to the deaf and that systems for seemless communication is implemented with the neckband and smart applications, thereby preventing dangerous accidents and enabling smooth communication with others because of deafness.
 
 
 ## 청각을 대신할 수 있는 넥밴드 보조 시스템 개발
